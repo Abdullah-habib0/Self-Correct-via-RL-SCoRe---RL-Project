@@ -3,7 +3,7 @@
 This project consist of 2 Experiments
 
 # 1. Score Algorithm
-Here, we implemented the whole SCoRe algorithm. We used distillgpt-2 for and 300 steps for stage 1 and stage 2 each implementing this. The dataset we used for this is GSM8K (We took 300 problems from this dataset), which is a math QnA dataset. This experiment consist of a binary (0 or 1) reward function, both stage 1 and 2 and charts.
+Here, we implemented the whole SCoRe algorithm. We used distillgpt-2 for implementing this and 300 steps for stage 1 and stage 2 each. The dataset we used for this is GSM8K (We took 300 problems from this dataset), which is a math QnA dataset. This experiment consist of a binary (0 or 1) reward function, both stage 1 and 2 and charts.
 # Results:
 Since we used only 600 steps (in total) and a very light weight model for this, therefore, we only got a small self correction score i.e., 0.010.
 
