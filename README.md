@@ -1,6 +1,7 @@
 # Self-Correct-via-RL-SCoRe---RL-Project
 
-# What is SCoRe: SCoRe (Self-Correction via Reinforcement Learning) is a reinforcement learning approach that trains Large Language Models (LLMs) to improve their own responses through iterative self-correction, without relying on an external teacher to provide corrected answers. You can access it here: https://arxiv.org/pdf/2409.12917
+# What is SCoRe: 
+SCoRe (Self-Correction via Reinforcement Learning) is a reinforcement learning approach that trains Large Language Models (LLMs) to improve their own responses through iterative self-correction, without relying on an external teacher to provide corrected answers. You can access it here: https://arxiv.org/pdf/2409.12917
 
 
 This project consist of 2 Experiments
